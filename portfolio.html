@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanga Bhavadeesh Sai Reddy | Fullstack Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0f172a; color: #f8fafc; scroll-behavior: smooth; }
+        .gradient-text {
+            background: linear-gradient(90deg, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .skill-badge {
+            background: rgba(56, 189, 248, 0.1);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            padding: 4px 12px;
+            border-radius: 99px;
+            font-size: 0.875rem;
+            color: #38bdf8;
+        }
+        .nav-link:hover { color: #38bdf8; transition: 0.3s; }
+    </style>
+</head>
+<body class="font-sans antialiased">
+
+    <nav class="sticky top-0 z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800 px-6">
+        <div class="max-w-6xl mx-auto py-4 flex justify-between items-center">
+            <div class="text-xl font-bold tracking-tighter uppercase">VBSR<span class="text-sky-400">.</span></div>
+            <div class="space-x-8 hidden md:flex items-center">
+                <a href="#skills" class="text-sm font-medium nav-link">Skills</a>
+                <a href="#work" class="text-sm font-medium nav-link">Projects</a>
+                <a href="https://github.com/Bhavadeeesh-1904" target="_blank" class="text-sm font-medium nav-link">GitHub</a>
+                <a href="mailto:bavadeeshvanga@gmail.com" class="bg-sky-500 hover:bg-sky-600 px-6 py-2 rounded-full text-sm font-bold transition text-white">Contact Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="max-w-5xl mx-auto text-center py-24 px-6">
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
+            I'm <span class="gradient-text">Bhavadeesh Sai Reddy</span>.
+        </h1>
+        <h2 class="text-2xl md:text-3xl text-slate-200 font-medium mb-8">
+            Fullstack Developer
+        </h2>
+        <p class="text-lg text-slate-400 mb-10 max-w-2xl mx-auto leading-relaxed">
+            I build end-to-end web applications, from seamless user interfaces to 
+            robust server-side architectures. Check out my latest repositories below.
+        </p>
+        <div class="flex flex-col md:flex-row justify-center gap-4">
+            <a href="https://github.com/Bhavadeeesh-1904" target="_blank" class="bg-sky-500 text-white px-8 py-3 rounded-lg font-bold hover:bg-sky-600 transition shadow-lg shadow-sky-500/20 flex items-center justify-center gap-2">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.823 1.102.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.298 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                View My GitHub
+            </a>
+            <a href="mailto:bavadeeshvanga@gmail.com" class="border border-slate-700 hover:border-sky-400 px-8 py-3 rounded-lg transition font-medium flex items-center justify-center">
+                Email Me
+            </a>
+        </div>
+    </header>
+
+    <section id="skills" class="max-w-6xl mx-auto px-6 py-20 border-t border-slate-900">
+        <h2 class="text-3xl font-bold mb-12 text-center">Technical Expertise</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-slate-900/50 p-8 rounded-2xl border border-slate-800">
+                <div class="text-sky-400 text-2xl mb-4 font-bold">Frontend</div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-badge">React / Next.js</span>
+                    <span class="skill-badge">Tailwind CSS</span>
+                    <span class="skill-badge">TypeScript</span>
+                </div>
+            </div>
+            <div class="bg-slate-900/50 p-8 rounded-2xl border border-slate-800">
+                <div class="text-indigo-400 text-2xl mb-4 font-bold">Backend</div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-badge">Node.js</span>
+                    <span class="skill-badge">Express</span>
+                    <span class="skill-badge">PostgreSQL</span>
+                </div>
+            </div>
+            <div class="bg-slate-900/50 p-8 rounded-2xl border border-slate-800">
+                <div class="text-purple-400 text-2xl mb-4 font-bold">DevOps</div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-badge">Git & GitHub</span>
+                    <span class="skill-badge">Docker</span>
+                    <span class="skill-badge">CI/CD</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="work" class="max-w-6xl mx-auto px-6 py-20">
+        <h2 class="text-3xl font-bold mb-12 border-l-4 border-sky-500 pl-4">Open Source & Projects</h2>
+        <div class="grid md:grid-cols-2 gap-10">
+            <div class="group bg-slate-900/30 p-1 rounded-2xl">
+                <div class="bg-slate-800 h-64 rounded-xl mb-6 flex items-center justify-center border border-slate-700 group-hover:border-sky-500/50 transition">
+                    <span class="text-slate-500 italic">Project Preview Coming Soon</span>
+                </div>
+                <h3 class="text-2xl font-bold mb-2 px-2">Portfolio Engine</h3>
+                <p class="text-slate-400 mb-4 px-2">A responsive, high-performance portfolio template built with Tailwind CSS.</p>
+                <div class="px-2 pb-4">
+                    <a href="https://github.com/Bhavadeeesh-1904" target="_blank" class="text-sky-400 text-sm font-bold hover:underline">View Code on GitHub →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 py-20 px-6 text-center border-t border-slate-900">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-4xl font-bold mb-6">Let's connect.</h2>
+            <a href="mailto:bavadeeshvanga@gmail.com" class="text-2xl font-bold text-white hover:text-sky-400 transition block mb-8">
+                bavadeeshvanga@gmail.com
+            </a>
+            <div class="flex justify-center gap-8">
+                <a href="https://github.com/Bhavadeeesh-1904" target="_blank" class="text-slate-500 hover:text-white transition">GitHub</a>
+                <a href="#" class="text-slate-500 hover:text-white transition">LinkedIn</a>
+            </div>
+            <div class="mt-12 text-slate-700 text-xs uppercase tracking-widest">
+                © 2026 Vanga Bhavadeesh Sai Reddy
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
